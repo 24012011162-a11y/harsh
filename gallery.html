@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery – Harshvardhan Anand</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .full-gallery{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .full-gallery a{ position:relative; overflow:hidden; border-radius:18px; aspect-ratio:4/5; border:1px solid var(--line); }
+  .full-gallery img{ width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
+  .full-gallery a:hover img{ transform:scale(1.06); }
+  .full-gallery figcaption{ position:absolute; left:0; right:0; bottom:0; padding:16px; background:linear-gradient(to top, rgba(0,0,0,0.75), transparent); color:#fff; font-weight:700; font-size:0.85rem; }
+  @media (max-width:760px){ .full-gallery{ grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html#home" class="brand"><span class="brand-mark">ह</span> Harshvardhan Anand</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">Profile</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌗</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding-bottom:24px;">
+  <div class="container">
+    <a class="back-link reveal" href="index.html">← Back home</a>
+    <span class="eyebrow reveal">Gallery</span>
+    <h1 class="reveal" style="font-size:clamp(2.2rem,4.4vw,3.2rem);">A glimpse of the journey</h1>
+    <p class="lede reveal">Yoga sessions, workshops, awards and the road to Gaumukh — moments from the work.</p>
+  </div>
+</header>
+
+<section style="padding-top:10px;">
+  <div class="container">
+    <div class="full-gallery reveal">
+      <a href="https://harshvardhananand.com/pic3.jpg" target="_blank" rel="noopener"><img src="https://harshvardhananand.com/pic3.jpg" alt="Yoga session"><figcaption>Yoga session</figcaption></a>
+      <a href="https://harshvardhananand.com/pic2.jpg" target="_blank" rel="noopener"><img src="https://harshvardhananand.com/pic2.jpg" alt="Workshop"><figcaption>Workshop</figcaption></a>
+      <a href="https://harshvardhananand.com/Gaumukh%20Sankalp%20Yatra.jpg" target="_blank" rel="noopener"><img src="https://harshvardhananand.com/Gaumukh%20Sankalp%20Yatra.jpg" alt="Gaumukh Sankalp Yatra"><figcaption>Gaumukh Sankalp Yatra</figcaption></a>
+      <a href="https://harshvardhananand.com/pic4.jpg" target="_blank" rel="noopener"><img src="https://harshvardhananand.com/pic4.jpg" alt="Awards"><figcaption>Awards</figcaption></a>
+      <a href="https://harshvardhananand.com/pic1.jpg" target="_blank" rel="noopener"><img src="https://harshvardhananand.com/pic1.jpg" alt="Public speaking"><figcaption>Public speaking</figcaption></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© <span class="year"></span> Harshvardhan Anand • Gallery</div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
